@@ -116,19 +116,6 @@ This project demonstrates an HDFS-compatible storage workflow through simulation
 
 ---
 
-## Repository Structure
-
-```
-Big-Data-Analytics-Pipeline/
-│
-├── Big_Data_Analytics_Pipeline_PySpark_Kafka.ipynb
-├── README.md
-├── requirements.txt
-└── dataset/
-```
-
----
-
 ## Future Improvements
 
 - Deploy on a real Apache Hadoop cluster
